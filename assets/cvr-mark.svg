@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#101e1b"/>
+  <text x="29" y="49" text-anchor="middle" font-family="Georgia,serif" font-size="50" fill="#dbbd84">C</text>
+  <path fill="#dbbd84" d="m47 7 2.5 7.5L57 17l-7.5 2.5L47 27l-2.5-7.5L37 17l7.5-2.5Z"/>
+</svg>
